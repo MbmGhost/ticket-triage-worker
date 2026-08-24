@@ -1,0 +1,9 @@
+name = "ticket-triage-worker"
+main = "src/index.ts"
+compatibility_date = "2024-09-01"
+
+# Set these with `wrangler secret put <NAME>` (or in .dev.vars for local dev)
+# HELPDESK_API_KEY   - API key for your help desk platform
+# HELPDESK_DOMAIN     - e.g. "yourcompany.freshdesk.com"
+# WEBHOOK_SHARED_SECRET - shared secret to verify inbound webhook calls
+# LLM_API_KEY         - (optional) key for an LLM provider used to draft responses

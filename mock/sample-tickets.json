@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1001",
+    "subject": "Site is down for everyone",
+    "description": "We're getting a 500 error on every page since about 10 minutes ago. Whole team is blocked.",
+    "requesterEmail": "ops@example.com",
+    "createdAt": "2026-08-24T14:02:00Z"
+  },
+  {
+    "id": "1002",
+    "subject": "Charged twice this month",
+    "description": "I was charged for my subscription twice on the same invoice date. Can you refund the duplicate?",
+    "requesterEmail": "finance@example.com",
+    "createdAt": "2026-08-24T13:10:00Z"
+  },
+  {
+    "id": "1003",
+    "subject": "How do I export my data?",
+    "description": "Is it possible to export all my records to CSV? Couldn't find the option in settings.",
+    "requesterEmail": "user@example.com",
+    "createdAt": "2026-08-24T09:45:00Z"
+  },
+  {
+    "id": "1004",
+    "subject": "Would love a dark mode",
+    "description": "Feature request: it would be great if the dashboard had a dark theme option.",
+    "requesterEmail": "user2@example.com",
+    "createdAt": "2026-08-23T22:15:00Z"
+  }
+]

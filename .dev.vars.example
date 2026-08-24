@@ -1,0 +1,4 @@
+HELPDESK_API_KEY=demo-key
+HELPDESK_DOMAIN=yourcompany.freshdesk.com
+WEBHOOK_SHARED_SECRET=change-me
+LLM_API_KEY=
